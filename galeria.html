@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Festival Raíces | Galería</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header class="cabecera">
+    <img src="img/logo.svg" alt="Logotipo del Festival Raíces" class="logo">
+    <h1>Festival Raíces</h1>
+    <p class="bajada">Imágenes y videos de ediciones anteriores</p>
+  </header>
+
+  <nav class="menu">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="programa.html">Programa</a></li>
+      <li><a href="galeria.html" class="activo">Galería</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <section id="fotos">
+      <h2>Galería de fotos</h2>
+      <p>Seis imágenes de las ediciones 2024 y 2025.</p>
+
+      <div class="galeria">
+
+        <figure class="tarjeta">
+          <img src="img/escenario.svg" alt="Escenario principal iluminado de noche">
+          <figcaption>Escenario principal</figcaption>
+        </figure>
+
+        <figure class="tarjeta">
+          <img src="img/publico.svg" alt="Público levantando los brazos frente al escenario">
+          <figcaption>Público, cierre 2025</figcaption>
+        </figure>
+
+        <figure class="tarjeta">
+          <img src="img/feria.svg" alt="Puestos de la feria de discos con cajas de vinilos">
+          <figcaption>Feria de discos</figcaption>
+        </figure>
+
+        <figure class="tarjeta">
+          <img src="img/taller.svg" alt="Participantes de un taller frente a una consola de sonido">
+          <figcaption>Taller de producción</figcaption>
+        </figure>
+
+        <figure class="tarjeta">
+          <img src="img/patio.svg" alt="Mesas del patio gastronómico bajo los árboles">
+          <figcaption>Patio gastronómico</figcaption>
+        </figure>
+
+        <figure class="tarjeta">
+          <img src="img/banda.svg" alt="Banda de cuatro músicos tocando en el escenario Bosque">
+          <figcaption>Escenario Bosque</figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+    <section id="video">
+      <h2>Video institucional</h2>
+      <!-- Etiqueta video de HTML5. poster = imagen de vista previa -->
+      <video src="video/resumen.mp4" poster="img/escenario.svg" controls width="640">
+        Tu navegador no admite la etiqueta video.
+        <a href="video/resumen.mp4">Descargar el video</a>
+      </video>
+      <p>Resumen de la edición 2025 (1 minuto).</p>
+    </section>
+
+    <section id="audio">
+      <h2>Adelanto sonoro</h2>
+      <!-- Etiqueta audio de HTML5 -->
+      <audio src="video/adelanto.mp3" controls>
+        Tu navegador no admite la etiqueta audio.
+      </audio>
+      <p>Fragmento del set de cierre.</p>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <p>Trabajo práctico de Diseño Web &mdash; Fundamentos</p>
+    <p>Alumno/a: Nombre y Apellido &mdash; Institución: Nombre de la institución &mdash; Fecha: noviembre 2026</p>
+    <p><a href="mailto:contacto@festivalraices.ar?subject=Consulta%20desde%20el%20sitio">contacto@festivalraices.ar</a></p>
+  </footer>
+
+</body>
+</html>

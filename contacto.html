@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Festival Raíces | Contacto</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header class="cabecera">
+    <img src="img/logo.svg" alt="Logotipo del Festival Raíces" class="logo">
+    <h1>Festival Raíces</h1>
+    <p class="bajada">Escribinos o inscribite como voluntario</p>
+  </header>
+
+  <nav class="menu">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="programa.html">Programa</a></li>
+      <li><a href="galeria.html">Galería</a></li>
+      <li><a href="contacto.html" class="activo">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <section id="formulario">
+      <h2>Inscripción de voluntarios</h2>
+      <p>Completá el formulario y nos comunicamos por correo.</p>
+
+      <form action="#" method="post" class="formulario">
+
+        <p>
+          <label for="nombre">Nombre y apellido</label>
+          <input type="text" id="nombre" name="nombre"
+                 placeholder="Ej.: Ana Pérez" required maxlength="60">
+        </p>
+
+        <p>
+          <label for="correo">Correo electrónico</label>
+          <input type="email" id="correo" name="correo"
+                 placeholder="ana@ejemplo.com" required>
+        </p>
+
+        <p>
+          <label for="edad">Edad</label>
+          <input type="number" id="edad" name="edad" min="16" max="99" required>
+        </p>
+
+        <p>
+          <label for="telefono">Teléfono</label>
+          <input type="tel" id="telefono" name="telefono" placeholder="11 5555 5555">
+        </p>
+
+        <p>
+          <label for="area">Área en la que querés colaborar</label>
+          <select id="area" name="area" required>
+            <option value="">Elegí una opción</option>
+            <option value="acreditacion">Acreditación</option>
+            <option value="sonido">Sonido</option>
+            <option value="prensa">Prensa y redes</option>
+            <option value="produccion">Producción</option>
+          </select>
+        </p>
+
+        <fieldset>
+          <legend>Disponibilidad</legend>
+          <p>
+            <input type="checkbox" id="dia-viernes" name="dias" value="viernes">
+            <label for="dia-viernes">Viernes 13</label>
+          </p>
+          <p>
+            <input type="checkbox" id="dia-sabado" name="dias" value="sabado">
+            <label for="dia-sabado">Sábado 14</label>
+          </p>
+          <p>
+            <input type="checkbox" id="dia-domingo" name="dias" value="domingo">
+            <label for="dia-domingo">Domingo 15</label>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>¿Participaste en ediciones anteriores?</legend>
+          <p>
+            <input type="radio" id="si" name="experiencia" value="si">
+            <label for="si">Sí</label>
+          </p>
+          <p>
+            <input type="radio" id="no" name="experiencia" value="no" checked>
+            <label for="no">No</label>
+          </p>
+        </fieldset>
+
+        <p>
+          <label for="mensaje">Contanos por qué querés participar</label>
+          <textarea id="mensaje" name="mensaje" rows="5"
+                    placeholder="Escribí acá tu mensaje" maxlength="500"></textarea>
+        </p>
+
+        <p>
+          <button type="submit" class="boton">Enviar inscripción</button>
+          <button type="reset" class="boton boton-secundario">Borrar</button>
+        </p>
+
+      </form>
+    </section>
+
+    <section id="datos">
+      <h2>Otros datos de contacto</h2>
+      <table>
+        <caption>Áreas del festival y sus responsables</caption>
+        <tr>
+          <th>Área</th>
+          <th>Responsable</th>
+          <th>Correo</th>
+        </tr>
+        <tr>
+          <td>Producción</td>
+          <td>Marina López</td>
+          <td><a href="mailto:produccion@festivalraices.ar">produccion@festivalraices.ar</a></td>
+        </tr>
+        <tr>
+          <td>Prensa</td>
+          <td>Julián Ferrer</td>
+          <td><a href="mailto:prensa@festivalraices.ar">prensa@festivalraices.ar</a></td>
+        </tr>
+      </table>
+
+      <p>
+        <a href="mailto:contacto@festivalraices.ar?subject=Consulta%20desde%20el%20sitio&amp;body=Hola,%20quer%C3%ADa%20consultar%20por...">
+          Escribir un correo con asunto y texto ya cargados
+        </a>
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <p>Trabajo práctico de Diseño Web &mdash; Fundamentos</p>
+    <p>Alumno/a: Nombre y Apellido &mdash; Institución: Nombre de la institución &mdash; Fecha: noviembre 2026</p>
+    <p><a href="mailto:contacto@festivalraices.ar?subject=Consulta%20desde%20el%20sitio">contacto@festivalraices.ar</a></p>
+  </footer>
+
+</body>
+</html>

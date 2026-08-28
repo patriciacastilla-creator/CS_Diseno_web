@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <circle cx="100" cy="100" r="92" fill="#f0dcc4"/>
+  <circle cx="100" cy="100" r="78" fill="none" stroke="#7a2e2e" stroke-width="6"/>
+  <path d="M100 40 L100 130" stroke="#7a2e2e" stroke-width="8" stroke-linecap="round"/>
+  <path d="M100 55 Q140 45 145 70 Q120 62 100 72 Z" fill="#7a2e2e"/>
+  <circle cx="86" cy="132" r="20" fill="#7a2e2e"/>
+  <text x="100" y="178" font-family="Verdana, Arial, sans-serif" font-size="20" fill="#7a2e2e" text-anchor="middle">RAICES</text>
+</svg>

@@ -1,0 +1,399 @@
+/* =========================================================
+   FESTIVAL RAÍCES - Hoja de estilos única para todo el sitio
+   Diseño Web - Nivel Fundamentos
+   =========================================================
+   ORDEN DEL ARCHIVO
+   1. Selector universal y ajustes generales
+   2. Selectores de ETIQUETA
+   3. Selectores de CLASE
+   4. Selectores de ID
+   5. Pseudo-clases de enlaces
+   6. Tablas
+   7. Formulario
+   8. Responsive (media queries)
+   ========================================================= */
+
+
+/* ---------------------------------------------------------
+   1. SELECTOR UNIVERSAL (*)
+   Se aplica a TODOS los elementos de la página.
+   box-sizing: border-box hace que el padding y el borde
+   queden DENTRO del ancho declarado. Evita sorpresas.
+   --------------------------------------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* ---------------------------------------------------------
+   2. SELECTORES DE ETIQUETA
+   Apuntan al nombre de la etiqueta, sin punto ni almohadilla.
+   --------------------------------------------------------- */
+
+body {
+  font-family: Georgia, "Times New Roman", serif;   /* Fuente */
+  font-size: 16px;                                  /* Tamaño */
+  line-height: 1.6;                                 /* Interlineado */
+  color: #2b2b2b;                                   /* Color de texto */
+  background-color: #f6f3ee;                        /* Fondo */
+}
+
+h1 {
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 2.2em;
+  font-weight: bold;                                /* Grosor */
+  text-transform: uppercase;                        /* Transformación */
+  letter-spacing: 2px;
+  color: #ffffff;
+}
+
+h2 {
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 1.5em;
+  color: #7a2e2e;
+  border-bottom: 2px solid #d9c7a7;                 /* Borde */
+  padding-bottom: 6px;
+  margin-bottom: 14px;
+}
+
+h3 {
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 1.15em;
+  color: #4a4a4a;
+  margin: 18px 0 8px 0;
+}
+
+p {
+  margin-bottom: 12px;
+  text-align: justify;                              /* Alineación */
+}
+
+ul, ol {
+  margin: 0 0 14px 24px;                            /* Margen exterior */
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+img {
+  max-width: 100%;      /* La imagen nunca se pasa del ancho de su caja */
+  height: auto;         /* Mantiene la proporción: no se deforma */
+  display: block;
+}
+
+figure {
+  margin: 16px 0;
+}
+
+figcaption {
+  font-size: 0.9em;
+  font-style: italic;                               /* Estilo */
+  color: #6b6b6b;
+  text-align: center;
+  margin-top: 6px;
+}
+
+main {
+  max-width: 960px;     /* El contenido no se estira infinito en pantallas grandes */
+  margin: 24px auto;    /* auto en los costados = centrado horizontal */
+  padding: 0 16px;
+}
+
+section {
+  background-color: #ffffff;
+  border: 1px solid #e4dccd;
+  border-radius: 4px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+
+/* ---------------------------------------------------------
+   3. SELECTORES DE CLASE (.)
+   Se pueden repetir todas las veces que haga falta.
+   En el HTML: <p class="bajada">
+   --------------------------------------------------------- */
+
+.cabecera {
+  background-color: #7a2e2e;
+  color: #ffffff;
+  text-align: center;
+  padding: 28px 16px;
+}
+
+.logo {
+  width: 90px;
+  margin: 0 auto 10px auto;   /* auto a los costados = logo centrado */
+}
+
+.bajada {
+  font-style: italic;
+  font-variant: small-caps;                         /* Variante */
+  text-align: center;
+  color: #f0dcc4;
+  margin-bottom: 0;
+}
+
+.menu {
+  background-color: #4a1c1c;
+}
+
+.menu ul {
+  list-style: none;      /* Saca los puntitos de la lista */
+  margin: 0;
+  padding: 0;
+  display: flex;         /* Display: pone los <li> uno al lado del otro */
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.menu li {
+  margin: 0;
+}
+
+.menu a {
+  display: block;        /* El enlace ocupa toda la caja: área de clic más grande */
+  padding: 14px 20px;
+  color: #f0dcc4;
+  text-decoration: none;                            /* Decoración: sin subrayado */
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 0.95em;
+}
+
+.menu a.activo {
+  background-color: #7a2e2e;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.destacado {
+  background-color: #fdf6e8;
+  border-left: 6px solid #c9a227;
+  padding: 18px 20px;
+  margin-bottom: 24px;
+}
+
+.indice {
+  background-color: #efe8db;
+  padding: 14px 20px;
+  margin-bottom: 24px;
+  border-radius: 4px;
+}
+
+.indice ul {
+  list-style: none;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.galeria {
+  display: flex;
+  flex-wrap: wrap;       /* Si no entran, pasan a la fila siguiente */
+  gap: 16px;
+}
+
+.tarjeta {
+  width: 30%;
+  min-width: 200px;
+  flex-grow: 1;
+  border: 1px solid #e4dccd;
+  padding: 10px;
+  background-color: #fbf9f5;
+  margin: 0;
+}
+
+.boton {
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 1em;
+  background-color: #7a2e2e;
+  color: #ffffff;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.boton-secundario {
+  background-color: #8b8b8b;
+}
+
+.pie {
+  background-color: #4a1c1c;
+  color: #e8d8c3;
+  text-align: center;
+  padding: 22px 16px;
+  font-size: 0.9em;
+}
+
+.pie p {
+  text-align: center;
+  margin-bottom: 4px;
+}
+
+.pie a {
+  color: #f0c987;
+}
+
+
+/* ---------------------------------------------------------
+   4. SELECTORES DE ID (#)
+   Un id es ÚNICO en la página. Se usa sobre todo para anclas.
+   En el HTML: <section id="presentacion">
+   --------------------------------------------------------- */
+
+#presentacion {
+  border-top: 5px solid #7a2e2e;
+}
+
+#descargas {
+  background-color: #f4f8f4;
+}
+
+
+/* ---------------------------------------------------------
+   5. PSEUDO-CLASES DE ENLACES
+   Respetar SIEMPRE este orden: link, visited, hover, active.
+   --------------------------------------------------------- */
+
+a:link    { color: #7a2e2e; }                 /* Enlace sin visitar */
+a:visited { color: #5c3a5c; }                 /* Ya visitado */
+a:hover   { color: #c9a227; text-decoration: underline; }  /* Mouse encima */
+a:active  { color: #000000; }                 /* En el momento del clic */
+
+.menu a:hover {
+  background-color: #a04242;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+
+/* ---------------------------------------------------------
+   6. TABLAS
+   cellpadding y cellspacing son atributos viejos del HTML.
+   Hoy se resuelven con CSS, así:
+   --------------------------------------------------------- */
+
+table {
+  border-collapse: collapse;   /* Reemplaza a cellspacing="0" */
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+caption {
+  font-style: italic;
+  text-align: left;
+  padding-bottom: 8px;
+  color: #6b6b6b;
+}
+
+th, td {
+  border: 1px solid #cbbfa8;
+  padding: 10px;               /* Reemplaza a cellpadding */
+  text-align: left;
+}
+
+th {
+  background-color: #7a2e2e;
+  color: #ffffff;
+  font-family: Verdana, Arial, sans-serif;
+}
+
+tr:nth-child(even) td {
+  background-color: #f6f3ee;   /* Filas pares con fondo, para leer mejor */
+}
+
+
+/* ---------------------------------------------------------
+   7. FORMULARIO
+   --------------------------------------------------------- */
+
+.formulario label {
+  display: block;
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 0.9em;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.formulario input[type="text"],
+.formulario input[type="email"],
+.formulario input[type="number"],
+.formulario input[type="tel"],
+.formulario select,
+.formulario textarea {
+  width: 100%;
+  max-width: 420px;
+  padding: 10px;
+  border: 1px solid #cbbfa8;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 1em;
+}
+
+.formulario fieldset {
+  border: 1px solid #cbbfa8;
+  padding: 14px;
+  margin-bottom: 16px;
+}
+
+.formulario legend {
+  font-family: Verdana, Arial, sans-serif;
+  font-weight: bold;
+  padding: 0 8px;
+}
+
+.formulario fieldset label {
+  display: inline;
+  font-weight: normal;
+}
+
+
+/* ---------------------------------------------------------
+   8. RESPONSIVE - MEDIA QUERIES
+   Las reglas de acá adentro se aplican SOLO cuando la
+   pantalla cumple la condición. Van al final del archivo.
+   --------------------------------------------------------- */
+
+/* Tablet: hasta 768px de ancho */
+@media (max-width: 768px) {
+
+  .tarjeta {
+    width: 45%;          /* Dos tarjetas por fila en vez de tres */
+  }
+
+  h1 {
+    font-size: 1.8em;
+  }
+
+}
+
+/* Celular: hasta 480px de ancho */
+@media (max-width: 480px) {
+
+  .menu ul {
+    flex-direction: column;   /* El menú se apila en vertical */
+  }
+
+  .menu a {
+    text-align: center;
+    border-bottom: 1px solid #7a2e2e;
+  }
+
+  .tarjeta {
+    width: 100%;              /* Una tarjeta por fila */
+  }
+
+  section {
+    padding: 14px;
+  }
+
+  p {
+    text-align: left;         /* Justificado en pantalla chica queda feo */
+  }
+
+}

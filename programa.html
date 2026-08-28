@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Festival Raíces | Programa</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header class="cabecera">
+    <img src="img/logo.svg" alt="Logotipo del Festival Raíces" class="logo">
+    <h1>Festival Raíces</h1>
+    <p class="bajada">Programa completo de la edición 2026</p>
+  </header>
+
+  <nav class="menu">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="programa.html" class="activo">Programa</a></li>
+      <li><a href="galeria.html">Galería</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <!-- Índice de anclas DENTRO de este mismo documento -->
+    <nav class="indice" id="arriba-programa">
+      <h2>En esta página</h2>
+      <ul>
+        <li><a href="#viernes">Viernes 13</a></li>
+        <li><a href="#sabado">Sábado 14</a></li>
+        <li><a href="#escenario-raiz">Escenario Raíz</a></li>
+        <li><a href="#descargas">Descargas</a></li>
+      </ul>
+    </nav>
+
+    <section id="viernes">
+      <h2>Viernes 13 de noviembre</h2>
+      <table>
+        <caption>Grilla del viernes por escenario y horario</caption>
+        <tr>
+          <th>Horario</th>
+          <th>Escenario Principal</th>
+          <th>Escenario Bosque</th>
+        </tr>
+        <tr>
+          <td>19:00</td>
+          <td>Las Tardes Largas</td>
+          <td>Dúo Sur</td>
+        </tr>
+        <tr>
+          <td>20:30</td>
+          <td>Carmín</td>
+          <td>Ruido Blanco</td>
+        </tr>
+        <tr>
+          <td>22:00</td>
+          <!-- colspan une dos columnas: la banda toca en los dos escenarios -->
+          <td colspan="2">Cierre conjunto: Orquesta del Río</td>
+        </tr>
+      </table>
+      <p><a href="#arriba-programa">Volver al índice</a></p>
+    </section>
+
+    <section id="sabado">
+      <h2>Sábado 14 de noviembre</h2>
+      <table>
+        <caption>Grilla del sábado por escenario y horario</caption>
+        <tr>
+          <th>Horario</th>
+          <th>Escenario Principal</th>
+          <th>Escenario Bosque</th>
+        </tr>
+        <tr>
+          <!-- rowspan une dos filas: el taller ocupa dos franjas horarias -->
+          <td rowspan="2">18:00 a 20:00</td>
+          <td>Taller de producción</td>
+          <td>Marea Baja</td>
+        </tr>
+        <tr>
+          <td>Taller de producción</td>
+          <td>Fósforo</td>
+        </tr>
+        <tr>
+          <td>21:00</td>
+          <td>Nieblas</td>
+          <td>La Comarca</td>
+        </tr>
+      </table>
+    </section>
+
+    <section id="escenario-raiz">
+      <h2>Escenario Raíz</h2>
+      <p>Espacio dedicado a proyectos que debutan en vivo. Cupo limitado a 200 personas
+        por función.</p>
+      <ul>
+        <li>Viernes 19:30 &mdash; Pequeño Invierno</li>
+        <li>Sábado 19:30 &mdash; Casa Vacía</li>
+        <li>Domingo 18:00 &mdash; Trenes de Papel</li>
+      </ul>
+    </section>
+
+    <section id="descargas">
+      <h2>Descargas</h2>
+      <p>Descargá el reglamento del predio en PDF. Se abre en una pestaña nueva:</p>
+      <p>
+        <a href="docs/reglamento.pdf" target="_blank" rel="noopener">
+          Reglamento del predio (PDF)
+        </a>
+      </p>
+      <p>
+        <!-- Ancla hacia OTRO documento: apunta a index.html, sección #que-hacer -->
+        <a href="index.html#que-hacer">Ver qué actividades hay en el festival</a>
+      </p>
+      <p>
+        <!-- Enlace absoluto a un sitio externo -->
+        <a href="https://developer.mozilla.org/es/" target="_blank" rel="noopener">
+          Documentación MDN (sitio externo)
+        </a>
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <p>Trabajo práctico de Diseño Web &mdash; Fundamentos</p>
+    <p>Alumno/a: Nombre y Apellido &mdash; Institución: Nombre de la institución &mdash; Fecha: noviembre 2026</p>
+    <p><a href="mailto:contacto@festivalraices.ar?subject=Consulta%20desde%20el%20sitio">contacto@festivalraices.ar</a></p>
+  </footer>
+
+</body>
+</html>

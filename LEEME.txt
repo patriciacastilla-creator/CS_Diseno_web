@@ -1,0 +1,24 @@
+PROYECTO DE EJEMPLO - "Festival Raíces"
+
+Este es un sitio COMPLETO que cumple con todos los requisitos de la
+consigna. Sirve como modelo de referencia: mirá el código fuente de
+cada archivo para ver cómo está resuelto cada tema.
+
+Dónde está cada contenido del temario:
+
+  index.html      estructura del documento, encabezados h1-h3, párrafos,
+                  listas ul y ol, imágenes con alt, figure/figcaption,
+                  etiquetas semánticas (header, nav, main, section,
+                  aside, footer), enlace mailto
+  programa.html   tablas con colspan y rowspan, anclas en el mismo
+                  documento y hacia otro documento, enlace a PDF con
+                  target="_blank", enlace externo absoluto
+  galeria.html    galería de 6 imágenes, video y audio de HTML5
+  contacto.html   formulario completo (input de varios tipos, select,
+                  textarea, fieldset, label, required, maxlength),
+                  tabla de datos, mailto con asunto y cuerpo
+  css/estilos.css selectores universal / etiqueta / clase / id,
+                  pseudo-clases de enlace, tipografía, cajas, colores,
+                  flexbox y media queries (responsive)
+
+NO copies este proyecto. Usalo para entender cómo se resuelve cada cosa.
